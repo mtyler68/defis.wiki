@@ -1,0 +1,5 @@
+Using the Java Service Loader pattern, all components will be instantiated, added to the application locator context (bean context), and lifecycled. This supports the ability to implement a highly stable core system that establishes the core system architecture components while offering the flexibility to plugin functional and behavior modules without modifying the code.
+
+Many IoC technologies already exist that support this level of modularity and are worth a review. Some of these include Guice, Spring, OSGi, and the new Java component architecture. Keep in mind that whatever the path, it needs to be compatible with the JavaFX bootstrapping mechanism as this is the selected UI and event architecture.
+
+The ultimate goal is to evaluate the IoC/DI options and select one that supports module start up and lifecycle management in the context of a JavaFX application.
